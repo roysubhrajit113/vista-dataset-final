@@ -1,0 +1,120 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "datikz-v3",
+  "dataset_size": 6883470116,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00000-of-00014.parquet": {
+      "num_bytes": 411535637,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00001-of-00014.parquet": {
+      "num_bytes": 442469897,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00002-of-00014.parquet": {
+      "num_bytes": 466896071,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00003-of-00014.parquet": {
+      "num_bytes": 460641264,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00004-of-00014.parquet": {
+      "num_bytes": 380832138,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00005-of-00014.parquet": {
+      "num_bytes": 469932584,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00006-of-00014.parquet": {
+      "num_bytes": 470338245,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00007-of-00014.parquet": {
+      "num_bytes": 462399307,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00008-of-00014.parquet": {
+      "num_bytes": 453182761,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00009-of-00014.parquet": {
+      "num_bytes": 447423297,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00010-of-00014.parquet": {
+      "num_bytes": 460059352,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00011-of-00014.parquet": {
+      "num_bytes": 457632176,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00012-of-00014.parquet": {
+      "num_bytes": 451309052,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/train-00013-of-00014.parquet": {
+      "num_bytes": 441343486,
+      "checksum": null
+    },
+    "hf://datasets/nllg/datikz-v3@ebc46732e670871f5f87b705e917c96bfc4831bb/data/test-00000-of-00001.parquet": {
+      "num_bytes": 33517195,
+      "checksum": null
+    }
+  },
+  "download_size": 6309512462,
+  "features": {
+    "caption": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "code": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 13192982578,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 6846918611,
+      "num_examples": 145366,
+      "shard_lengths": [
+        11584,
+        10684,
+        10184,
+        10284,
+        12183,
+        10183,
+        10283,
+        10583,
+        10183,
+        10483,
+        10683,
+        10183,
+        10983,
+        6883
+      ],
+      "dataset_name": "datikz-v3"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 36551505,
+      "num_examples": 542,
+      "dataset_name": "datikz-v3"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
